@@ -1,0 +1,15 @@
+=== PEDIDO ===
+Cliente: Pedro
+CPF: 123
+E-mail: 123
+Endereco: 123
+
+Itens:
+Calabresa | G: R$45 | P: R$35
+
+Subtotal: R$45.00
+Desconto: R$10.00
+Total Final: R$35.00
+Pagamento: Dinheiro
+Tipo: Entrega
+==================

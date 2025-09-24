@@ -1,0 +1,25 @@
+1|pizza|salgada|salgada|||49# PIZZAS SALGADAS
+1|Calabresa|Pizza de calabresa com cebola|Pizzas Salgadas|45|35|
+2|Marguerita|Pizza marguerita tradicional|Pizzas Salgadas|42|32|
+3|Frango com Catupiry|Frango desfiado com catupiry|Pizzas Salgadas|48|38|
+4|Portuguesa|Presunto, ovo, cebola e azeitona|Pizzas Salgadas|50|40|
+
+# PIZZAS DOCES
+5|Chocolate|Chocolate ao leite e granulado|Pizzas Doces|40|30|
+6|Romeu e Julieta|Goiabada com queijo|Pizzas Doces|42|32|
+7|Prestígio|Chocolate com coco|Pizzas Doces|45|35|
+
+# SOBREMESAS
+8|Brigadeiro|Brigadeiro cremoso|Sobremesas|||15
+9|Pudim|Pudim de leite condensado|Sobremesas|||12
+10|Sorvete|Sorvete de baunilha 200ml|Sobremesas|||10
+
+# REFRIGERANTES
+11|Coca-Cola|Refrigerante 350ml|Refrigerantes|||8
+12|Guaraná|Refrigerante 350ml|Refrigerantes|||7
+13|Fanta Laranja|Refrigerante 350ml|Refrigerantes|||7
+
+# SUCOS
+14|Laranja|Suco natural de laranja 300ml|Sucos|||6
+15|Abacaxi|Suco natural de abacaxi 300ml|Sucos|||6
+16|Morango|Suco natural de morango 300ml|Sucos|||6
